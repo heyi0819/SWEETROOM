@@ -44,7 +44,7 @@ npm run deploy:check
 
 ## 正式上線前
 
-網站與 D1 已部署到正式 Cloudflare 帳號，網址為 https://sweetroom.heyi0819.workers.dev/ 。已匯入原本 6 款商品並設定 LINE 通知秘密值；目前暫停接單，等待既有 LIFF Endpoint 更新及真機驗收。詳見 [正式部署紀錄](docs/PRODUCTION.md)。尚未發送真實測試訊息，也未刪除舊 Sheet。
+網站與 D1 已部署到正式 Cloudflare 帳號，網址為 https://sweetroom.heyi0819.workers.dev/ 。已匯入原本 6 款商品並設定 LINE 通知秘密值；使用者已回報 LIFF 設定、正式登入與店家後台驗收通過。目前暫停接單，剩下 [手機完整下單與通知驗收](docs/MOBILE_ACCEPTANCE.md)。詳見 [正式部署紀錄](docs/PRODUCTION.md)。尚未發送真實測試訊息，也未刪除舊 Sheet。
 
 請依 [部署與 LINE 設定](docs/DEPLOYMENT.md) 完成帳號設定。正式資料庫預設暫停接單、沒有示範商品與示範帳號，避免誤接單。
 
@@ -59,5 +59,5 @@ src/domain.js        台灣日期、欄位驗證、金額與資料轉換
 migrations/          D1 資料庫結構
 scripts/             本機伺服器與 SQLite 適配器
 tests/               後端與瀏覽器流程測試
-wrangler.jsonc       Cloudflare 設定（需替換正式 D1 ID）
+wrangler.jsonc       Cloudflare 設定（已綁定正式帳號與 D1）
 ```
