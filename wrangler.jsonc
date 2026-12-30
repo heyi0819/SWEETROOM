@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sweetroom",
+  "account_id": "86f3ad39b0f5dddab2b0a3f4811733b0",
   "main": "src/worker.js",
   "compatibility_date": "2026-01-01",
   "assets": {
@@ -13,15 +14,17 @@
     {
       "binding": "DB",
       "database_name": "sweetroom",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "64effbc5-4f94-46da-874e-7fecdeed71fa",
       "migrations_dir": "migrations",
     },
   ],
   "vars": {
     "ENVIRONMENT": "production",
-    "LIFF_ID": "",
-    "LINE_LOGIN_CHANNEL_ID": "",
-    "LINE_ADD_FRIEND_URL": "",
+    "LIFF_ID": "2009466422-vSvBojn2",
+    "LINE_LOGIN_CHANNEL_ID": "2009466422",
+    "LINE_ADD_FRIEND_URL": "https://line.me/R/ti/p/@913vdqqa",
   },
-  "triggers": { "crons": ["*/5 * * * *"] },
+  "triggers": {
+    "crons": ["*/5 * * * *"],
+  },
 }

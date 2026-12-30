@@ -44,7 +44,7 @@ npm run deploy:check
 
 ## 正式上線前
 
-目前是**可本機操作及驗證的實作**。尚未連接店家的正式 Cloudflare／LINE 帳號，也沒有建立正式 D1 資料庫、發送真實 LINE 訊息、發布網站或刪除舊 Sheet。
+網站與 D1 已部署到正式 Cloudflare 帳號，網址為 https://sweetroom.heyi0819.workers.dev/ 。已匯入原本 6 款商品並設定 LINE 通知秘密值；目前暫停接單，等待既有 LIFF Endpoint 更新及真機驗收。詳見 [正式部署紀錄](docs/PRODUCTION.md)。尚未發送真實測試訊息，也未刪除舊 Sheet。
 
 請依 [部署與 LINE 設定](docs/DEPLOYMENT.md) 完成帳號設定。正式資料庫預設暫停接單、沒有示範商品與示範帳號，避免誤接單。
 
