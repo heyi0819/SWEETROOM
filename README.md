@@ -44,7 +44,7 @@ npm run deploy:check
 
 ## 正式上線前
 
-網站與 D1 已部署到正式 Cloudflare 帳號，網址為 https://sweetroom.heyi0819.workers.dev/ 。已匯入原本 6 款商品並設定 LINE 通知秘密值；使用者已回報 LIFF 設定、正式登入與店家後台驗收通過。目前暫停接單，剩下 [手機完整下單與通知驗收](docs/MOBILE_ACCEPTANCE.md)。詳見 [正式部署紀錄](docs/PRODUCTION.md)。尚未發送真實測試訊息，也未刪除舊 Sheet。
+網站與 D1 已部署到正式 Cloudflare 帳號，網址為 https://sweetroom.heyi0819.workers.dev/ 。已匯入原本 6 款商品並設定 LINE 通知秘密值；使用者已完成 LIFF 登入、店家後台、實際下單與兩階段 LINE 通知驗收。測試單及相關紀錄已依使用者指示清除，目前暫停接單，由店家決定開放時間。詳見 [正式部署紀錄](docs/PRODUCTION.md) 與 [手機補驗清單](docs/MOBILE_ACCEPTANCE.md)。舊 Sheet 尚未刪除。
 
 請依 [部署與 LINE 設定](docs/DEPLOYMENT.md) 完成帳號設定。正式資料庫預設暫停接單、沒有示範商品與示範帳號，避免誤接單。
 
